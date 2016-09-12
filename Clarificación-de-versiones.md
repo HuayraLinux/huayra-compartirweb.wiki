@@ -5,8 +5,7 @@ mientras duda la refactorización.
 La rama "estable" es la que contiene el paquete estable, la versión 1:0.5.11 al momento de
 escribir esta página:
 
-[img]https://monosnap.com/file/yBB2SFY8uVAheet8xPsEA3p3vHodZB.png[/img]
-
+![Alt text](https://monosnap.com/file/n8cTmsdZvYYvjivr5WJC99TtcjLAYS.png)
 
 # ¿Por qué la refactorización?
 
